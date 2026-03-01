@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6fb;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Banner */
+.banner {
+    background: linear-gradient(to right, #2563eb, #1e40af);
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.banner h1, .banner h2 {
+    font-size: 36px;
+}
+
+/* Slogan */
+.slogan {
+    padding: 40px 20px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.block_3 {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.block_3:hover {
+    transform: translateY(-5px);
+}
+
+.block_3 h3 {
+    color: #2563eb;
+}
+
+/* Content */
+.content, .main-content {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.content-item {
+    display: flex;
+    gap: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.content-item.reverse {
+    flex-direction: row-reverse;
+}
+
+.content-text h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.content-image img {
+    width: 350px;
+    border-radius: 14px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1e40af;
+}
+
+/* Video */
+.video-container {
+    margin: 30px 0;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Figure */
+figure img {
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 10px;
+    color: #555;
+}
+
+/* Footer */
+.footer {
+    background: #0f172a;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.footer h3 {
+    color: #38bdf8;
+}
+
+.footer a {
+    color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content-image img {
+        width: 100%;
+    }
+}
